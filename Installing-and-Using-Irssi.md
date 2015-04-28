@@ -17,7 +17,7 @@ The message of the day will be shown once you join a server. Here is an example 
 
 Next you will want to create a new channel. Use:  
 /channel #Channelname  
-This will create a new channel with Channelname as it's name.
+This will create a new channel with Channelname as it's name. You will need to create a new channel before the bot can join you.
 ![Channel Create](http://i.imgur.com/s05meV4.png)
 
 This is what you're joined channel looks like. Now you are free to type messages and possibly respond to the bot.
