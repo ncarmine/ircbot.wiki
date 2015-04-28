@@ -31,5 +31,6 @@ or
 sudo nano /etc/ircd-hybrid/ircd.motd  
 
 Reset the server with:  
-sudo /etc/init.d/ircd-hybrid restart   
+sudo /etc/init.d/ircd-hybrid restart  
+ 
 Now you're set to go with your IRC server  
