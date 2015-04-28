@@ -1,7 +1,7 @@
 This is an explanation on how to install Irssi on linux.
 
-First off you will want to install irssi to do that you use:
-sudo apt-get install irssi
+First off you will want to install irssi to do that you use:  
+sudo apt-get install irssi  
 This is shown in the image below
 ![Installing Irssi](http://i.imgur.com/ZAsQOhQ.png)
 
