@@ -1,5 +1,5 @@
-First start off by installing ircd-hybrid to do that you type:  
-sudo apt-get install ircd-hybrid  
+First, install ircd-hybrid:
+`sudo apt-get install ircd-hybrid`  
 An example installation is shown below. Make sure to enter Y.
 ![Saying Y to install](http://i.imgur.com/24YXiVJ.png)
 
@@ -14,23 +14,24 @@ That's all you need to type to join the server.
 Here's a quick look of how to join the server with irssi.
 ![Quickie Lookie](http://i.imgur.com/rdwVNk9.png)
 
-Restart the server with:  
-sudo /etc/init.d/ircd-hybrid restart
+If you would like to set the Message of The Day use:  
+`sudo vim /etc/ircd-hybrid/ircd.motd`  
+or  
+`sudo nano /etc/ircd-hybrid/ircd.motd`
+
+One issue that may arise is you or the bot may stall a few seconds before connecting to the server. If this is the case, you will not immediately see the Debian swirl (as part of the default motd), and you may see a message saying "No Ident Response" for a few seconds before connecting. In this situation, restart the server by typing:  
+`sudo /etc/init.d/ircd-hybrid restart`
 
 
-Also below this is a quick review! The most important thing to note is how to restart the server if you encounter any problems.
+Below is a quick installation review. The most important thing to note is how to restart the server if you encounter any problems.
 
-apt-get install ircd-hybrid  
-This will install an IRC server on your linux device.  
+To install an IRC server on your linux device:  
+`apt-get install ircd-hybrid`  
 Now you can get out your IRC client and join the server.  
 To connect to the server use the IP address 127.0.0.1  
-The port for the connection should already be set as 6667  
-If you would like to set the Message of The Day use:  
-sudo vim /etc/ircd-hybrid/ircd.motd  
-or  
-sudo nano /etc/ircd-hybrid/ircd.motd  
+The port for the connection should already be set as 6667   
 
 Reset the server with:  
-sudo /etc/init.d/ircd-hybrid restart  
+`sudo /etc/init.d/ircd-hybrid restart`  
  
 Now you're set to go with your IRC server  
