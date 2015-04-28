@@ -26,7 +26,7 @@ One issue that may arise is you or the bot may stall a few seconds before connec
 Below is a quick installation review. The most important thing to note is how to restart the server if you encounter any problems.
 
 To install an IRC server on your linux device:  
-`apt-get install ircd-hybrid`  
+`sudo apt-get install ircd-hybrid`  
 Now you can get out your IRC client and join the server.  
 To connect to the server use the IP address 127.0.0.1  
 The port for the connection should already be set as 6667   
