@@ -6,7 +6,7 @@ An example installation is shown below. Make sure to enter Y.
 You will receive this throwback shadow screen. We suggest you say no, since we know the program will work if you enter no. We're not sure what the consequences are if you say yes.
 ![Throwback Time to say no](http://i.imgur.com/EjKcfmo.png)
 
-Now the program will in finish installing. Once it's installed you will be good to go. The connection for the server will be:  
+Now the program will finish installing. Once it's installed you will be good to go. The connection for the server will be:  
 127.0.0.1  
 That's all you need to type to join the server.
 ![Finishing install](http://i.imgur.com/3XnOH3q.png)
