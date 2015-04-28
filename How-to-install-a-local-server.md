@@ -12,7 +12,7 @@ That's all you need to type to join the server.
 ![Finishing install](http://i.imgur.com/3XnOH3q.png)
 
 Here's a quick look of how to join the server with irssi.
-![Quickie Lookie](http://i.imgur.com/3XnOH3q.png)
+![Quickie Lookie](http://i.imgur.com/rdwVNk9.png)
 
 Restart the server with:  
 sudo /etc/init.d/ircd-hybrid restart
