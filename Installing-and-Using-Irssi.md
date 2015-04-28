@@ -15,8 +15,8 @@ An example of joining a local server called ircd-hybrid is shown below.
 The message of the day will be shown once you join a server. Here is an example of what a message of the day could look like.
 ![Server Joined](http://i.imgur.com/UI0HaZ4.png)
 
-Next you will want to create a new channel. Use:
-/channel #Channelname
+Next you will want to create a new channel. Use:  
+/channel #Channelname  
 This will create a new channel with Channelname as it's name.
 ![Channel Create](http://i.imgur.com/s05meV4.png)
 
