@@ -1,4 +1,4 @@
-First, install ircd-hybrid:
+First, install ircd-hybrid:  
 `sudo apt-get install ircd-hybrid`  
 An example installation is shown below. Make sure to enter Y.
 ![Saying Y to install](http://i.imgur.com/24YXiVJ.png)
