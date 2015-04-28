@@ -1,9 +1,24 @@
 First start off by installing ircd-hybrid to do that you type:  
 sudo apt-get install ircd-hybrid  
-An example installation is shown below
+An example installation is shown below. Make sure to enter Y.
+![Saying Y to install](http://i.imgur.com/24YXiVJ.png)
+
+You will receive this throwback shadow screen. We suggest you say no, since we know the program will work if you enter no. We're not sure what the consequences are if you say yes.
+![Throwback Time to say no](http://i.imgur.com/EjKcfmo.png)
+
+Now the program will in finish installing. Once it's installed you will be good to go. The connection for the server will be:  
+127.0.0.1  
+That's all you need to type to join the server.
+![Finishing install](http://i.imgur.com/3XnOH3q.png)
+
+Here's a quick look of how to join the server with irssi.
+![Quickie Lookie](http://i.imgur.com/3XnOH3q.png)
+
+Restart the server with:  
+sudo /etc/init.d/ircd-hybrid restart
 
 
-
+Also below this is a quick review! The most important thing to note is how to restart the server if you encounter any problems.
 
 apt-get install ircd-hybrid  
 This will install an IRC server on your linux device.  
