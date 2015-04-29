@@ -3,47 +3,49 @@ For example, to peform 2+2 if the bot's name was \"CoolBot\":"
 "CoolBot: math 2 + 2"  
 
 #Available commands with examples:  
-Function math:   
+The bots name is CoolBot in each of these examples.
+
+Function math (Calculates a basic operation):   
 math [num1] [operator] [num2]   
-Ex: math 1 + 2  
+Ex: CoolBot: math 1 + 2  
 
-Function sqrt:  
+Function sqrt (Calculates square root of a number):  
 [sqrt/cbrt] [number]  
-Ex: sqrt 4  
+Ex: CoolBot: sqrt 4  
 
-Function Hypot:  
+Function Hypot (Calculates the hypotenuse of a triangle):  
 hypot [num1] [num2]  
-Ex: hypot 3 4  
+Ex: CoolBot: hypot 3 4  
 
-Function QuadForm:  
-[numA] [numB] [numC]  
-Ex: QuadForm 1 3 2
+Function QuadForm (Calculates the quadratic formula):  
+QuadForm [numA] [numB] [numC]  
+Ex: CoolBot: QuadForm 1 3 2
 
-Function Trig:  
+Function Trig (Calculates a trig function):  
 [function] [number] [deg]  
-Ex: cos 2pi   Ex: sin 90 deg  
+Ex: CoolBot: cos 2pi   Ex: CoolBot: sin 90 deg  
 
 Function: quoteAdd:  
 .q add [quote]  
-Ex: .q add I want to add this quote!  
+Ex: CoolBot: .q add I want to add this quote!  
 
 Function quoteDelete:  
 .q delete [number]  
-Ex: .q delete 1	
+Ex: CoolBot: .q delete 1	
 
 Function quotePrint:  
 .q print [number]  
-Ex: .q print 1	
+Ex: CoolBot: .q print 1	
 
 Function quotePrintAll:  
 .q printall  
-Ex: .q printall  
+Ex: CoolBot: .q printall  
 
-Function affectionDis:  
+Function affectionDis (Displays bots affection towards a user):  
 Affection User1  
-Ex: Affection User1  
+Ex: CoolBot: Affection User1  
 Note: This function only works for User1 no other users have been added to it
 
-Function affectionCom:  
+Function affectionCom (The affection commands for the bot):  
 [Hit/Poke/Play/Mean/Love]  
 Ex: CoolBot: Pet bot
